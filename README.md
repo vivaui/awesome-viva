@@ -26,6 +26,7 @@ English | [简体中文](README.zh-CN.md)
 
 Applications built with Viva whose source is public.
 
+- [api-doc-go-viva](https://github.com/leihenshang/api-doc-go-viva) - A WebView-free API documentation and request-collection client that opens local YAML collections, sends HTTP requests, previews Markdown docs natively and ships a built-in MCP server so AI assistants can search, read and edit collections. `Linux` `Windows` · MIT + Commons Clause
 - [Motty](https://github.com/t8y2/motty) - An SSH workspace with a terminal, SFTP, port forwarding, remote desktops and an AI assistant in one native window. `macOS` `Windows` `Linux` · Apache-2.0
 - [Peck](https://github.com/eryajf/Peck) - A macOS menu bar assistant that inspects quarantine and code-signing state, then opens a blocked app after you confirm. `macOS` · Apache-2.0
 - [Tinglan](https://github.com/talongao/tinglan) - An unofficial, experimental Huawei Music client with a native library, lyrics, twelve themes and a dockable player. `macOS` · AGPL-3.0
