@@ -32,6 +32,7 @@ Applications built with Viva whose source is public.
 - [Tinglan](https://github.com/talongao/tinglan) - An unofficial, experimental Huawei Music client with a native library, lyrics, twelve themes and a dockable player. `macOS` · AGPL-3.0
 - [Viff](https://github.com/1lck/viff) - A lightweight native Git client with line staging, side-by-side diffs and paginated history. `macOS` `Windows` · MIT
 - [GoIM](https://github.com/Ezreal-byte/GoIM) - A desktop messenger with automatic device discovery, direct and group chat, and file sharing over a local network. `macOS` `Windows` `Linux` · Apache-2.0
+- [VivaZipline](https://github.com/jusix08062004/VivaZipline) - A fast, multi-connection download manager with BitTorrent, HLS/DASH streams, queues, browser extension capture, and 6 themes for everyday users and power downloaders. `macOS` `Windows` `Linux` · MIT
 
 ## Official resources
 
